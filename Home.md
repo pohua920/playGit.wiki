@@ -11,6 +11,6 @@ Welcome to the playGit wiki!
 
 `--`
 
-DBeaver 6.2.4<database>
+DBeaver 6.2.4<<database>>
 
-WinMerge 2.16.6.0 x64<data merge>
+WinMerge 2.16.6.0 x64<<data merge>>
