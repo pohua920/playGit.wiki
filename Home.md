@@ -4,9 +4,6 @@ Welcome to the playGit wiki!
 
 `-----common tools`
 
-DBeaver 6.2.4
-
-
 `-----Mac tools`
 
 
